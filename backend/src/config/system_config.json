@@ -1,0 +1,78 @@
+{
+  "attendanceSettings": {
+    "defaultRadius": 50,
+    "maxAllowedRadius": 200,
+    "defaultDuration": 30,
+    "qrExpiryTime": 10,
+    "gracePeriod": 5,
+    "gpsRequired": true,
+    "attendanceToggle": true
+  },
+  "systemSettings": {
+    "institutionName": "Kumasi Technical University (KsTU)",
+    "departmentName": "Computer Science Department",
+    "contactEmail": "info.cs@kstu.edu.gh",
+    "contactPhone": "+233 (0) 322 022 387",
+    "timezone": "UTC",
+    "emailHost": "smtp.kstu.edu.gh",
+    "emailPort": 587,
+    "systemBranding": "COMPSSA Digital Hub"
+  },
+  "securitySettings": {
+    "passwordMinLength": 8,
+    "requireNumbers": true,
+    "requireSpecial": true,
+    "sessionTimeout": 60,
+    "loginAttemptLimit": 5,
+    "twoFactorRequired": false,
+    "accountLockoutPolicy": "Lockout for 15 minutes"
+  },
+  "academicConfig": {
+    "academicYears": ["2025/2026", "2026/2027"],
+    "semesters": ["1st Semester", "2nd Semester"],
+    "levels": ["L-100", "L-200", "L-300", "L-400"],
+    "departments": ["Computer Science", "Software Engineering", "Information Technology"],
+    "programmes": ["BSc. Computer Science", "BTech. Software Engineering", "Diploma in Information Technology"]
+  },
+  "backups": [
+    {
+      "filename": "backup_2026_06_15.sql",
+      "date": "2026-06-15",
+      "time": "12:00 PM",
+      "size": "4.2 MB",
+      "status": "Success",
+      "triggeredBy": "System Scheduler"
+    },
+    {
+      "filename": "backup_2026_06_22.sql",
+      "date": "2026-06-22",
+      "time": "12:00 PM",
+      "size": "4.3 MB",
+      "status": "Success",
+      "triggeredBy": "System Scheduler"
+    }
+  ],
+  "files": [
+    {
+      "name": "Jane_Amoah_Profile.jpg",
+      "category": "Profile Photo",
+      "size": "154 KB",
+      "uploadedBy": "Jane Amoah",
+      "uploadedAt": "2026-06-10"
+    },
+    {
+      "name": "Software_Architecture_Syllabus.pdf",
+      "category": "Learning Resource",
+      "size": "2.1 MB",
+      "uploadedBy": "Mock Lecturer",
+      "uploadedAt": "2026-06-12"
+    },
+    {
+      "name": "OSI_Model_Diagram.png",
+      "category": "Learning Resource",
+      "size": "850 KB",
+      "uploadedBy": "Mock Lecturer",
+      "uploadedAt": "2026-06-14"
+    }
+  ]
+}

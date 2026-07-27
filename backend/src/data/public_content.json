@@ -1,0 +1,657 @@
+{
+  "departmentInfo": {
+    "history": "Established in 2004, the Computer Science Department at Kumasi Technical University (KsTU) has been at the forefront of technological education in Ghana. What started as a small department with a handful of computers has grown into a leading hub of computing excellence, equipping students with practical skills to solve real-world problems. Over the past two decades, we have continuously adapted our curricula to reflect industrial trends and global standards, training thousands of industry leaders who drive tech innovation globally.",
+    "vision": "To be a world-class center of excellence in computer science education, research, and innovation, producing graduates who are technically competent and ethically responsible.",
+    "mission": "To provide high-quality, hands-on tertiary education and training in computer science, software engineering, networks, and artificial intelligence, fostering research and industry collaboration to address national and global challenges.",
+    "whyChoose": [
+      "State-of-the-Art Computing Labs with high-speed internet and modern hardware.",
+      "Industry-Aligned Curricula developed in partnership with leading tech companies and professional bodies.",
+      "Experienced & Supportive Faculty who are active researchers and industry practitioners.",
+      "Active Student Association (COMPSSA) offering hackathons, mentorship, and career fairs.",
+      "Excellent Career Outcomes with over 90% of graduates finding employment within 6 months."
+    ],
+    "stats": {
+      "students": 1200,
+      "lecturers": 24,
+      "programmes": 5,
+      "graduates": 3500
+    }
+  },
+  "programmes": [
+    {
+      "id": "btech-computer-science",
+      "title": "B.Tech Computer Science",
+      "duration": "4 Years",
+      "qualification": "Bachelor of Technology",
+      "shortDesc": "A comprehensive four-year program focusing on advanced software design, databases, networks, software engineering, and system administration.",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=600",
+      "overview": "The Bachelor of Technology in Computer Science is designed to prepare students with advanced software design, network security, database management, and programming capabilities. Grounded in computational theory and practical software engineering principles, it equips students for high-impact software careers.",
+      "entryRequirements": [
+        "WASSCE / SSSCE Candidates: Credits in English, Mathematics, and Integrated Science plus credits in three elective subjects (including Elective Mathematics and Physics).",
+        "HND Graduates: Can apply for direct entry into Level 300 (Top-up)."
+      ],
+      "careers": [
+        "Software Engineer",
+        "Database Administrator",
+        "Web Developer",
+        "System Analyst"
+      ],
+      "skills": [
+        "Advanced Software Design",
+        "Enterprise Databases",
+        "Web Application Development",
+        "Operating Systems Administration"
+      ],
+      "semesterStructure": [
+        {
+          "semester": "Year 1, Semester 1",
+          "courses": [
+            "Introduction to Computing",
+            "Calculus & Algebra",
+            "Communication Skills"
+          ]
+        },
+        {
+          "semester": "Year 1, Semester 2",
+          "courses": [
+            "Programming Fundamentals",
+            "Digital Design",
+            "Technical Writing"
+          ]
+        }
+      ],
+      "sampleCourses": [
+        "Software Engineering",
+        "Database Systems",
+        "Computer Networks",
+        "Web Application Development"
+      ],
+      "certifications": [
+        "Oracle Database Administrator",
+        "Cisco CCNA"
+      ],
+      "internship": "Includes a mandatory 8-week industrial internship at the end of the second and third year.",
+      "facilities": [
+        "Main Software Engineering Lab",
+        "High Performance Computing Suite"
+      ],
+      "faqs": [
+        {
+          "question": "Is this programme accredited?",
+          "answer": "Yes, all programmes offered by the Computer Science Department are fully accredited by the National Accreditation Board."
+        }
+      ],
+      "published": true
+    },
+    {
+      "id": "hnd-computer-science",
+      "title": "HND Computer Science",
+      "duration": "3 Years",
+      "qualification": "Higher National Diploma",
+      "shortDesc": "A comprehensive three-year program focusing on computational theory, programming foundations, databases, and practical IT applications.",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=600",
+      "overview": "The Higher National Diploma (HND) in Computer Science is designed to produce middle-level IT professionals with solid knowledge and hands-on skills in computer systems, programming, and database design. Students are exposed to intensive lab sessions and real-world projects to prepare them for both immediate employment and further academic pursuits.",
+      "entryRequirements": [
+        "WASSCE / SSSCE Applicants: Passes in three core subjects (English, Mathematics, Integrated Science) plus passes in elective subjects (including Elective Mathematics, Physics, Chemistry, or Applied Electricity).",
+        "GCE 'O' and 'A' Level Applicants: Five 'O' Level passes plus two 'A' Level passes in relevant subjects.",
+        "Mature Applicants: Must be 25 years or older and pass a departmental entrance exam."
+      ],
+      "careers": [
+        "Database Administrator",
+        "Software Developer",
+        "IT Support Engineer",
+        "Network Administrator"
+      ],
+      "skills": [
+        "Procedural & OOP Programming",
+        "Relational Database Management",
+        "Web Development",
+        "Computer Troubleshooting"
+      ],
+      "semesterStructure": [
+        {
+          "semester": "Year 1, Semester 1",
+          "courses": [
+            "Introduction to IT",
+            "Algebra and Calculus",
+            "Communication Skills"
+          ]
+        },
+        {
+          "semester": "Year 1, Semester 2",
+          "courses": [
+            "C++ Programming",
+            "Digital Electronics",
+            "Technical Writing"
+          ]
+        }
+      ],
+      "sampleCourses": [
+        "Database Management",
+        "System Analysis & Design",
+        "Web Development",
+        "Network Administration"
+      ],
+      "certifications": [
+        "Oracle Certified Associate",
+        "CompTIA A+"
+      ],
+      "internship": "A mandatory 8-week industrial internship at the end of the second year to provide students with practical industry experience.",
+      "facilities": [
+        "Main Computer Science Lab",
+        "Software Engineering Lab"
+      ],
+      "faqs": [
+        {
+          "question": "Can I top up to a BTech after this program?",
+          "answer": "Yes, graduates of the HND Computer Science program are eligible for a 1-year top-up to BTech in Computer Science or Software Engineering."
+        }
+      ],
+      "published": true
+    },
+    {
+      "id": "diploma-hardware-networking",
+      "title": "Diploma in Hardware & Networking",
+      "duration": "2 Years",
+      "qualification": "Diploma",
+      "shortDesc": "A practical program specialized in computer hardware diagnostics, repair, network design, routing, and network administration.",
+      "image": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?auto=format&fit=crop&q=80&w=600",
+      "overview": "This program focuses on the physical components of computer systems and the infrastructure that connects them. Students learn how to assemble, configure, troubleshoot, and maintain computer systems, as well as how to design and manage local and wide-area networks.",
+      "entryRequirements": [
+        "WASSCE / SSSCE Applicants: Passes in English, Mathematics, and Integrated Science plus passes in three elective subjects.",
+        "Technical / Vocational School Graduates: Relevant certificates in electricals, electronics, or ICT."
+      ],
+      "careers": [
+        "Network Technician",
+        "Hardware Support Specialist",
+        "System Administrator",
+        "IT Helpdesk Supervisor"
+      ],
+      "skills": [
+        "PC Repair & Maintenance",
+        "Network Infrastructure & Design",
+        "Cisco Routing & Switching",
+        "Network Security Protocols"
+      ],
+      "semesterStructure": [
+        {
+          "semester": "Year 1, Semester 1",
+          "courses": [
+            "Basic Electronics",
+            "Intro to Computer Systems",
+            "Algebra"
+          ]
+        },
+        {
+          "semester": "Year 1, Semester 2",
+          "courses": [
+            "PC Hardware Maintenance",
+            "Network Protocols",
+            "Communications"
+          ]
+        }
+      ],
+      "sampleCourses": [
+        "Basic Electronics",
+        "PC Hardware Maintenance",
+        "Routing & Switching",
+        "Network Security Essentials"
+      ],
+      "certifications": [
+        "CompTIA Network+",
+        "Cisco CCNA",
+        "CompTIA Security+"
+      ],
+      "internship": "A mandatory industrial internship focusing on hardware repairs and network maintenance in local tech and corporate institutions.",
+      "facilities": [
+        "Computer Hardware Workshop",
+        "Cisco Networking Lab"
+      ],
+      "faqs": [
+        {
+          "question": "Is this course mostly theoretical?",
+          "answer": "No, this program is 70% hands-on and practical, with extensive time spent in our hardware workshop and networking labs."
+        }
+      ],
+      "published": true
+    },
+    {
+      "id": "diploma-information-technology",
+      "title": "Diploma in Information Technology",
+      "duration": "2 Years",
+      "qualification": "Diploma",
+      "shortDesc": "A practical, two-year programme focusing on database systems, office systems, web programming, and essential digital business systems.",
+      "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&q=80&w=600",
+      "overview": "The Diploma in Information Technology is a practical, two-year programme focusing on database systems, office systems, web programming, and essential digital business systems.",
+      "entryRequirements": [
+        "WASSCE / SSSCE Applicants: Passes in English, Mathematics, and Integrated Science plus passes in three elective subjects."
+      ],
+      "careers": [
+        "IT Assistant",
+        "Web Designer",
+        "Helpdesk Specialist",
+        "Database Clerk"
+      ],
+      "skills": [
+        "Office Automation Systems",
+        "Structured Database Systems",
+        "Front-End Web Layouts",
+        "IT Support Operations"
+      ],
+      "semesterStructure": [
+        {
+          "semester": "Year 1, Semester 1",
+          "courses": [
+            "Office Automation",
+            "Intro to Web Systems",
+            "Algebra"
+          ]
+        },
+        {
+          "semester": "Year 1, Semester 2",
+          "courses": [
+            "Introduction to Web Design",
+            "Basic Hardware Support",
+            "Communications"
+          ]
+        }
+      ],
+      "sampleCourses": [
+        "Office Automation",
+        "Introduction to Web Design",
+        "Database Applications",
+        "Information Systems"
+      ],
+      "certifications": [
+        "CompTIA A+",
+        "Microsoft Office Specialist"
+      ],
+      "internship": "Includes a mandatory 8-week industrial attachment in administrative or IT support offices.",
+      "facilities": [
+        "Core IT Laboratories",
+        "Web Development Studio"
+      ],
+      "faqs": [
+        {
+          "question": "Can I do a degree top-up later?",
+          "answer": "Yes, you can top-up to a BTech in Computer Science or IT after completing this diploma."
+        }
+      ],
+      "published": true
+    },
+    {
+      "id": "artificial-intelligence",
+      "title": "Artificial Intelligence",
+      "duration": "4 Years",
+      "qualification": "Bachelor of Technology",
+      "shortDesc": "A cutting-edge program covering machine learning, deep learning, natural language processing, computer vision, and data science.",
+      "image": "https://images.unsplash.com/photo-1507146426996-ef05306b995a?auto=format&fit=crop&q=80&w=600",
+      "overview": "This program introduces students to the foundations of intelligence in machines. Through mathematical modeling, data structures, and advanced programming languages (such as Python), students learn how to train machine learning models, implement computer vision solutions, and build smart agents.",
+      "entryRequirements": [
+        "WASSCE / SSSCE Candidates: Credit passes in English, Mathematics, Integrated Science, and three elective subjects (including Elective Mathematics and Physics)."
+      ],
+      "careers": [
+        "Machine Learning Engineer",
+        "Data Scientist",
+        "AI Research Analyst",
+        "NLP Engineer"
+      ],
+      "skills": [
+        "Python Data Science Stack",
+        "Machine Learning & Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision"
+      ],
+      "semesterStructure": [
+        {
+          "semester": "Year 1, Semester 1",
+          "courses": [
+            "Introduction to Artificial Intelligence",
+            "Calculus & Linear Algebra",
+            "Python Programming"
+          ]
+        },
+        {
+          "semester": "Year 1, Semester 2",
+          "courses": [
+            "Python for AI",
+            "Physics for Computing",
+            "Communications"
+          ]
+        }
+      ],
+      "sampleCourses": [
+        "Linear Algebra & Probability",
+        "Machine Learning Foundations",
+        "Deep Learning & Neural Networks",
+        "Natural Language Processing"
+      ],
+      "certifications": [
+        "Google Professional Data Engineer",
+        "Microsoft Certified: Azure AI Engineer"
+      ],
+      "internship": "An internship focused on data analysis, machine learning research, or smart automation in tech hubs and research labs.",
+      "facilities": [
+        "Artificial Intelligence and Data Science Lab",
+        "GPU Computing Infrastructure"
+      ],
+      "faqs": [
+        {
+          "question": "Do I need a strong math background?",
+          "answer": "Yes, Artificial Intelligence involves statistics, probability, linear algebra, and calculus, which are core parts of the curriculum."
+        }
+      ],
+      "published": true
+    }
+  ],
+  "staff": [
+    {
+      "id": "staff-1",
+      "name": "Dr. Ebenezer Asante",
+      "category": "Head of Department",
+      "position": "Senior Lecturer & HOD",
+      "qualification": "PhD in Computer Science, MSc in Software Engineering",
+      "specialization": "Software Architecture, Machine Learning",
+      "email": "easante@kstu.edu.gh",
+      "office": "CS Department Block B, Room 102",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=300",
+      "published": true
+    },
+    {
+      "id": "staff-2",
+      "name": "Prof. Kingsley Owusu-Agyemang",
+      "category": "Professors",
+      "position": "Professor of Computing",
+      "qualification": "PhD in Network Security, MSc in Telecommunication",
+      "specialization": "Cryptography, Distributed Networks",
+      "email": "kowusu@kstu.edu.gh",
+      "office": "Academic Office Block C, Room 204",
+      "photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=300",
+      "published": true
+    },
+    {
+      "id": "staff-3",
+      "name": "Dr. Sarah Boateng",
+      "category": "Senior Lecturers",
+      "position": "Senior Lecturer",
+      "qualification": "PhD in Information Technology, MSc in Computer Engineering",
+      "specialization": "Human-Computer Interaction, Cloud Systems",
+      "email": "sboateng@kstu.edu.gh",
+      "office": "CS Department Block B, Room 105",
+      "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=300",
+      "published": true
+    },
+    {
+      "id": "staff-4",
+      "name": "Mr. Joseph Kwame Mensah",
+      "category": "Lecturers",
+      "position": "Lecturer & Coordinator",
+      "qualification": "MSc in Network Security, BSc in Computer Science",
+      "specialization": "Computer Networks, Database Systems",
+      "email": "jmensah@kstu.edu.gh",
+      "office": "ICT Lab Complex, Room 3",
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=300",
+      "published": true
+    },
+    {
+      "id": "staff-5",
+      "name": "Mrs. Abena Dufie",
+      "category": "Administrative Staff",
+      "position": "Department Secretary",
+      "qualification": "BBA in Secretaryship & Management",
+      "specialization": "Office Administration, Student Relations",
+      "email": "adufie@kstu.edu.gh",
+      "office": "Department Reception, Block B",
+      "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=300",
+      "published": true
+    }
+  ],
+  "leaders": [
+    {
+      "id": "leader-1",
+      "name": "Emmanuel Kwaku Mensah",
+      "position": "President",
+      "level": "L-400",
+      "profile": "Emmanuel is a software enthusiast who aims to leverage digital tools to make departmental interactions seamless. He oversees all COMPSSA activities and operations.",
+      "photo": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=300",
+      "published": true
+    },
+    {
+      "id": "leader-2",
+      "name": "Blessing Opare-Addo",
+      "position": "Vice President",
+      "level": "L-300",
+      "profile": "Blessing is passionate about women in technology and data science. She coordinates the academic committees and assists the President in executive decisions.",
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=300",
+      "published": true
+    },
+    {
+      "id": "leader-3",
+      "name": "Prince Boamah",
+      "position": "General Secretary",
+      "level": "L-300",
+      "profile": "Prince handles all departmental records, meeting minutes, and official correspondence between students and the faculty.",
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=300",
+      "published": true
+    },
+    {
+      "id": "leader-4",
+      "name": "Anita Serwaa Prempeh",
+      "position": "Treasurer",
+      "level": "L-300",
+      "profile": "Anita manages the association's finances, budgets, and ensures transparency in all COMPSSA financial transactions.",
+      "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=300",
+      "published": true
+    },
+    {
+      "id": "leader-5",
+      "name": "Isaac Boateng",
+      "position": "Organizer",
+      "level": "L-300",
+      "profile": "Isaac is in charge of organizing departmental events, hackathons, and sports activities. He ensures student engagement is high.",
+      "photo": "https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&q=80&w=300",
+      "published": true
+    },
+    {
+      "id": "leader-6",
+      "name": "Kofi Agyei",
+      "position": "PRO",
+      "level": "L-200",
+      "profile": "Kofi is the voice of the association. He manages the noticeboards, social media channels, and public relations.",
+      "photo": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=300",
+      "published": true
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gallery-1",
+      "title": "COMPSSA Hackathon 2026",
+      "category": "Academic",
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=800",
+      "likes": 42,
+      "description": "Students collaborating in real-time on coding solutions during the 24-hour COMPSSA Annual Hackathon held at ICT Lab A.",
+      "photographer": "Kofi Agyei (PRO)",
+      "date": "2026-04-12",
+      "event": "Annual Hackathon",
+      "location": "Kumasi Tech Univ ICT Lab A",
+      "published": true
+    },
+    {
+      "id": "gallery-2",
+      "title": "Hardware Networking Practicals",
+      "category": "Practical Labs",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=800",
+      "likes": 29,
+      "description": "Second-year Diploma students configuring Cisco routers and terminating network cables in the Cisco Networking Lab.",
+      "photographer": "Dr. Sarah Boateng",
+      "date": "2026-05-18",
+      "event": "Hardware Practicals Session",
+      "location": "Cisco Networking Lab",
+      "published": true
+    },
+    {
+      "id": "gallery-3",
+      "title": "Inaugural AI Seminar",
+      "category": "Seminars",
+      "image": "https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&q=80&w=800",
+      "likes": 35,
+      "description": "Guest lecturers discussing the impact of AI and Cyber Defense systems in West Africa, hosted in the KsTU Great Hall.",
+      "photographer": "Bright Studio",
+      "date": "2026-06-02",
+      "event": "Tech Seminar Series",
+      "location": "Kumasi Tech Univ Great Hall",
+      "published": true
+    },
+    {
+      "id": "gallery-4",
+      "title": "COMPSSA Sports Week 2026",
+      "category": "Socials",
+      "image": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&q=80&w=800",
+      "likes": 48,
+      "description": "Computer Science department football team wins the annual tournament final match.",
+      "photographer": "Kofi Agyei (PRO)",
+      "date": "2026-03-24",
+      "event": "Annual Sports Festival",
+      "location": "Kumasi Tech Univ Sports Field",
+      "published": true
+    },
+    {
+      "id": "gallery-5",
+      "title": "Cloud Practical Session",
+      "category": "Practical Labs",
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800",
+      "likes": 31,
+      "description": "Students deploying full-stack web applications on cloud infrastructure in ICT Lab B.",
+      "photographer": "Dr. Sarah Boateng",
+      "date": "2026-05-10",
+      "event": "Cloud Computing Hands-on Session",
+      "location": "Kumasi Tech Univ ICT Lab B",
+      "published": true
+    },
+    {
+      "id": "gallery-6",
+      "title": "COMPSSA General Assembly",
+      "category": "Seminars",
+      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=800",
+      "likes": 52,
+      "description": "Students and executives gather in the lecture theatre for the first general assembly of the semester.",
+      "photographer": "Kofi Agyei (PRO)",
+      "date": "2026-02-18",
+      "event": "COMPSSA General Meeting",
+      "location": "CS Lecture Hall 1",
+      "published": true
+    }
+  ],
+  "achievements": [
+    {
+      "id": "achievement-1",
+      "title": "1st Place at National Hackathon 2026",
+      "date": "2026-03-15",
+      "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=600",
+      "summary": "KsTU Computer Science students outperformed 15 other universities to win the national programming trophy.",
+      "fullStory": "A team of three final-year BTech Computer Science students representing Kumasi Technical University won the national tech innovation hackathon. Their project, a smart agricultural water conservation system powered by IoT sensors and machine learning, was praised for its feasibility and relevance to local farmers. The team received a grand prize of GHS 20,000, internship opportunities, and incubation support from leading tech companies in Ghana.",
+      "eventDetails": "Ghana National Tertiary Programming Contest held at Accra Digital Centre.",
+      "peopleInvolved": "Emmanuel Kwaku Mensah, Blessing Opare-Addo, Bright Osei",
+      "outcome": "Grand Trophy, GHS 20,000 cash, and 3-month incubation project support.",
+      "related": "Tech Innovation Award, Department Incubation Launch",
+      "published": true
+    },
+    {
+      "id": "achievement-2",
+      "title": "Establishment of the State-of-the-Art AI Lab",
+      "date": "2026-02-10",
+      "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&q=80&w=600",
+      "summary": "The department partnered with international technology firms to open a modern GPU-powered AI laboratory.",
+      "fullStory": "In a bid to support the newly introduced Bachelor of Technology in Artificial Intelligence program, the department collaborated with international partners to build and resource a state-of-the-art AI Lab. Equipped with high-end NVIDIA GPU units, high-speed data servers, and smart boards, the lab will support deep learning model training, computer vision research, and undergraduate practicals.",
+      "eventDetails": "Official Commissioning by the Vice-Chancellor of KsTU.",
+      "peopleInvolved": "Dr. Ebenezer Asante, Faculty Board, External Donors",
+      "outcome": "Modern Research Lab operational for students and lecturers.",
+      "related": "Launch of BTech Artificial Intelligence",
+      "published": true
+    },
+    {
+      "id": "achievement-3",
+      "title": "Best Technical University Award 2026",
+      "date": "2026-05-20",
+      "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=600",
+      "summary": "Kumasi Technical University was named the best technical university in computing and technology.",
+      "fullStory": "The Association of Technical Universities in Ghana awarded KsTU the coveted Computing & Technology Excellence Award for 2026. The department of Computer Science played a pivotal role in this achievement through its robust research publications, high graduate employment rate, and state-of-the-art facilities.",
+      "eventDetails": "Annual Technical University Rankings Ceremony held in Accra.",
+      "peopleInvolved": "HOD, Vice-Chancellor, Faculty Members",
+      "outcome": "Ranking trophy and research grants of GHS 50,000.",
+      "related": "Research Hub expansion, computing rankings",
+      "published": true
+    },
+    {
+      "id": "achievement-4",
+      "title": "Departmental incubation project launch",
+      "date": "2026-06-10",
+      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=600",
+      "summary": "The computer science department successfully launched its new tech incubation hub for student startups.",
+      "fullStory": "In collaboration with international venture capitals, the department launched a tech incubator program to support student-led software ventures. The incubator provides office space, mentoring from industry veterans, high-speed servers, and early-stage seed funding to convert final year projects into commercial startups.",
+      "eventDetails": "Inauguration ceremony at the new department block.",
+      "peopleInvolved": "Dr. Ebenezer Asante, Tech Startups, Industry Mentors",
+      "outcome": "Launch of 3 student startups with seed funding.",
+      "related": "Incubation Program, Startup seed fund",
+      "published": true
+    }
+  ],
+  "events": [
+    {
+      "id": "event-1",
+      "title": "Introduction to Full-Stack Node.js",
+      "date": "2026-07-12",
+      "time": "10:00 AM - 1:00 PM",
+      "location": "KsTU ICT Lab A",
+      "category": "Workshop",
+      "organizer": "COMPSSA Academic Committee",
+      "desc": "A hands-on coding session covering Express and MySQL server setups in KsTU ICT Lab A. Recommended for level 200 and 300 students.",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800",
+      "registrationEnabled": true,
+      "registered": [],
+      "published": true
+    },
+    {
+      "id": "event-2",
+      "title": "AI & Cybersecurity in Africa",
+      "date": "2026-07-28",
+      "time": "2:00 PM - 5:00 PM",
+      "location": "KsTU Great Hall",
+      "category": "Seminar",
+      "organizer": "Computer Science Department Office",
+      "desc": "Distinguished guest lecture discussing career paths, ethical AI, and threat defenses. Open to the public.",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800",
+      "registrationEnabled": false,
+      "registered": [],
+      "published": true
+    },
+    {
+      "id": "event-3",
+      "title": "COMPSSA Tech Summit 2026",
+      "date": "2026-08-05",
+      "time": "09:00 AM - 4:00 PM",
+      "location": "Kumasi Tech Univ Auditorium",
+      "category": "Summit",
+      "organizer": "COMPSSA Executives",
+      "desc": "Annual gathering of software developers, students, and tech enthusiasts at KsTU.",
+      "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=800",
+      "registrationEnabled": true,
+      "registered": [],
+      "published": true
+    },
+    {
+      "id": "event-4",
+      "title": "COMPSSA Freshers Orientation 2025",
+      "date": "2025-11-15",
+      "time": "10:00 AM - 12:30 PM",
+      "location": "CS Lecture Theatre",
+      "category": "Orientation",
+      "organizer": "CS Faculty Board",
+      "desc": "Official orientation session welcoming all new students to the Computer Science Department.",
+      "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800",
+      "registrationEnabled": false,
+      "registered": [],
+      "published": true
+    }
+  ]
+}
